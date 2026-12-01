@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Quantum Unique Ergodicity o
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/quantum-unique-ergodicity-on-negatively-curved-manifolds/#step-pm-104-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/pm-104-formalize|Formalize Quantum Unique Ergodicity on Negatively Curved Manifolds in Lean 4]]
+
+### Unlocks
+
+- [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/frt_71c8c3455df4|Push the frontier: Quantum Unique Ergodicity on Negatively Curved Manifolds]]
 
 <!-- agihome:end -->
 

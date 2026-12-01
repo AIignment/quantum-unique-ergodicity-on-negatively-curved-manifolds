@@ -27,6 +27,8 @@ Let (M,g) be a compact negatively curved Riemannian manifold. Prove that every c
 
 - [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/pm-104-formalize|Formalize Quantum Unique Ergodicity on Negatively Curved Manifolds in Lean 4]] `verified` · w20
 - [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/pm-104-frontier|Map barriers, subcases & attack frontier for Quantum Unique Ergodicity on Negatively Curved Manifolds]] `verified` · w30
+- [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/frt_71c8c3455df4|Push the frontier: Quantum Unique Ergodicity on Negatively Curved Manifolds]] `verified` · w60
+- [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/task_4e18fa35146cd41a|Check the distinction between position and phase limits on a flat torus]] `verified` · w10
 
 <!-- agihome:end -->
 

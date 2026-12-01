@@ -6,7 +6,7 @@ title: "Formalize Quantum Unique Ergodicity on Negatively Curved Manifolds in Le
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/quantum-unique-ergodicity-on-negatively-curved-manifolds/#step-pm-104-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Quantum
 ### Unlocks
 
 - [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/pm-104-frontier|Map barriers, subcases & attack frontier for Quantum Unique Ergodicity on Negatively Curved Manifolds]]
+- [[programs/quantum-unique-ergodicity-on-negatively-curved-manifolds/frt_71c8c3455df4|Push the frontier: Quantum Unique Ergodicity on Negatively Curved Manifolds]]
 
 <!-- agihome:end -->
 
